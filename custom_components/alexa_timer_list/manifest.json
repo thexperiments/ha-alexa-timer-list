@@ -1,0 +1,12 @@
+{
+  "domain": "alexa_timer_list",
+  "name": "Alexa Timer List",
+  "codeowners": ["@thexperiments"],
+  "config_flow": true,
+  "dependencies": ["timer_list"],
+  "documentation": "https://github.com/thexperiments/ha-alexa-timer-list",
+  "integration_type": "service",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/thexperiments/ha-alexa-timer-list/issues",
+  "version": "1.0.0"
+}

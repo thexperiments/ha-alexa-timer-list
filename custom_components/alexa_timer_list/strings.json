@@ -1,0 +1,8 @@
+{
+  "title": "Alexa Timer List",
+  "config": {
+    "abort": {
+      "already_configured": "Alexa Timer List is already set up."
+    }
+  }
+}
